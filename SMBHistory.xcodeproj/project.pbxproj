@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D1D3145C3B25DDA54AD8B5C /* SMBHistoryCore in Frameworks */ = {isa = PBXBuildFile; productRef = 54B2E3A40E70B4EDD5F4A1C1 /* SMBHistoryCore */; };
+		219EB95DBC9903778EB8B3A9 /* SMBHistoryFinder.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4B4860B3499831DA3B264AF0 /* SMBHistoryFinder.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		79E7B5AC359EFDA163C218E7 /* LetsMove in Frameworks */ = {isa = PBXBuildFile; productRef = 395A068876D40A265B791550 /* LetsMove */; };
+		B8AA0110799C14642688DA04 /* Handoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2958630EA1B242E2FBAECA1B /* Handoff.swift */; };
+		C756238026BAC4575431F5B0 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = E86FB98F46B3A80AFAEDAD1E /* AppIcon.icon */; };
+		D27ED23CAFE6FDA035229B1A /* FinderSync.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE0B4DBC70A12F188534CAB /* FinderSync.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6009EFCEA8560A806E17424D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 151A60462E8588FD341B508A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC4B62FB5296D215E3D489C0;
+			remoteInfo = SMBHistoryFinder;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F8DE11C4671A0332BC5BCA85 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				219EB95DBC9903778EB8B3A9 /* SMBHistoryFinder.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0BC972A18D78B1E6809754B1 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		2958630EA1B242E2FBAECA1B /* Handoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Handoff.swift; sourceTree = "<group>"; };
+		33767C0FC72365B104F13157 /* smb-history */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "smb-history"; path = .; sourceTree = SOURCE_ROOT; };
+		33BB5BBF01D55435C4BDEF0E /* SMB History.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SMB History.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B4860B3499831DA3B264AF0 /* SMBHistoryFinder.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SMBHistoryFinder.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE0B4DBC70A12F188534CAB /* FinderSync.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FinderSync.framework; path = System/Library/Frameworks/FinderSync.framework; sourceTree = SDKROOT; };
+		E86FB98F46B3A80AFAEDAD1E /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1477803AAC72947391768ECF /* SMBHistoryFinder */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SMBHistoryFinder;
+			sourceTree = "<group>";
+		};
+		727EEB53487DB227A019D6CD /* SMBHistoryApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SMBHistoryApp;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5F217D78FDCD1E1C860A4E40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D27ED23CAFE6FDA035229B1A /* FinderSync.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8490598EA243F3D94723C205 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D1D3145C3B25DDA54AD8B5C /* SMBHistoryCore in Frameworks */,
+				79E7B5AC359EFDA163C218E7 /* LetsMove in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13CF99E05AF7C0D24438876E = {
+			isa = PBXGroup;
+			children = (
+				6D9B927E67DA64C0601DE315 /* Bundle */,
+				D6CDEEF4A09C04A926FB0237 /* Config */,
+				4E756ED2A78AB150F3C29740 /* Packages */,
+				2AE050590A70B58348EA928A /* Sources */,
+				DF6B79CC81225BF9632A4628 /* Frameworks */,
+				4236F8A441BD8C80609CCDB6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		242BF005F9AECD729F47D902 /* Handoff */ = {
+			isa = PBXGroup;
+			children = (
+				2958630EA1B242E2FBAECA1B /* Handoff.swift */,
+			);
+			path = Handoff;
+			sourceTree = "<group>";
+		};
+		2AE050590A70B58348EA928A /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				727EEB53487DB227A019D6CD /* SMBHistoryApp */,
+				359D03EC32D2BF03DD87A491 /* SMBHistoryCore */,
+				1477803AAC72947391768ECF /* SMBHistoryFinder */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		359D03EC32D2BF03DD87A491 /* SMBHistoryCore */ = {
+			isa = PBXGroup;
+			children = (
+				242BF005F9AECD729F47D902 /* Handoff */,
+			);
+			path = SMBHistoryCore;
+			sourceTree = "<group>";
+		};
+		4236F8A441BD8C80609CCDB6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33BB5BBF01D55435C4BDEF0E /* SMB History.app */,
+				4B4860B3499831DA3B264AF0 /* SMBHistoryFinder.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4E756ED2A78AB150F3C29740 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				33767C0FC72365B104F13157 /* smb-history */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		6D9B927E67DA64C0601DE315 /* Bundle */ = {
+			isa = PBXGroup;
+			children = (
+				E86FB98F46B3A80AFAEDAD1E /* AppIcon.icon */,
+			);
+			path = Bundle;
+			sourceTree = "<group>";
+		};
+		D6CDEEF4A09C04A926FB0237 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				0BC972A18D78B1E6809754B1 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		DF6B79CC81225BF9632A4628 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8FE0B4DBC70A12F188534CAB /* FinderSync.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		80CFEFD12EB82405A32A5E4D /* SMBHistory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F65973A0E5D305A6AA26F4E9 /* Build configuration list for PBXNativeTarget "SMBHistory" */;
+			buildPhases = (
+				FA8A44F917A14DC420DE20E3 /* Sources */,
+				550E352D01A23032B8ABAB74 /* Resources */,
+				8490598EA243F3D94723C205 /* Frameworks */,
+				F8DE11C4671A0332BC5BCA85 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE340BCC4C10CAC2DDC8A1D5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				727EEB53487DB227A019D6CD /* SMBHistoryApp */,
+			);
+			name = SMBHistory;
+			packageProductDependencies = (
+				54B2E3A40E70B4EDD5F4A1C1 /* SMBHistoryCore */,
+				395A068876D40A265B791550 /* LetsMove */,
+			);
+			productName = SMBHistory;
+			productReference = 33BB5BBF01D55435C4BDEF0E /* SMB History.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AC4B62FB5296D215E3D489C0 /* SMBHistoryFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF8E4D55C5AC54B917032C75 /* Build configuration list for PBXNativeTarget "SMBHistoryFinder" */;
+			buildPhases = (
+				64A8B179509780BB3527ADEE /* Sources */,
+				D487714F7A2BD1019563569B /* Resources */,
+				5F217D78FDCD1E1C860A4E40 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1477803AAC72947391768ECF /* SMBHistoryFinder */,
+			);
+			name = SMBHistoryFinder;
+			packageProductDependencies = (
+			);
+			productName = SMBHistoryFinder;
+			productReference = 4B4860B3499831DA3B264AF0 /* SMBHistoryFinder.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		151A60462E8588FD341B508A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					80CFEFD12EB82405A32A5E4D = {
+						ProvisioningStyle = Automatic;
+					};
+					AC4B62FB5296D215E3D489C0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 37DA77C5D8471B2F2B0496B1 /* Build configuration list for PBXProject "SMBHistory" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 13CF99E05AF7C0D24438876E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				66B553DB7289F6E6B195D548 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4236F8A441BD8C80609CCDB6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				80CFEFD12EB82405A32A5E4D /* SMBHistory */,
+				AC4B62FB5296D215E3D489C0 /* SMBHistoryFinder */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		550E352D01A23032B8ABAB74 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C756238026BAC4575431F5B0 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D487714F7A2BD1019563569B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		64A8B179509780BB3527ADEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8AA0110799C14642688DA04 /* Handoff.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA8A44F917A14DC420DE20E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EE340BCC4C10CAC2DDC8A1D5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC4B62FB5296D215E3D489C0 /* SMBHistoryFinder */;
+			targetProxy = 6009EFCEA8560A806E17424D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1BBE0FDB764FC95A1F2D3DF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Bundle/Extension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Bundle/Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.kamal.smbhistory.FinderSync;
+				PRODUCT_NAME = SMBHistoryFinder;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2623F9E5BD3368C61C522798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0BC972A18D78B1E6809754B1 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5;
+			};
+			name = Debug;
+		};
+		2BFD79D4E01FD73322CE008F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Bundle/Extension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = "Bundle/Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.kamal.smbhistory.FinderSync;
+				PRODUCT_NAME = SMBHistoryFinder;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		4FA7182673916C70522B60CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				EXECUTABLE_NAME = SMBHistory;
+				INFOPLIST_FILE = "Bundle/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.kamal.smbhistory;
+				PRODUCT_MODULE_NAME = SMBHistoryApp;
+				PRODUCT_NAME = "SMB History";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		5D5939C258148CBADD4A53D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0BC972A18D78B1E6809754B1 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5;
+			};
+			name = Release;
+		};
+		63E445FBE09FE31756BCC1A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				EXECUTABLE_NAME = SMBHistory;
+				INFOPLIST_FILE = "Bundle/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.kamal.smbhistory;
+				PRODUCT_MODULE_NAME = SMBHistoryApp;
+				PRODUCT_NAME = "SMB History";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		37DA77C5D8471B2F2B0496B1 /* Build configuration list for PBXProject "SMBHistory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2623F9E5BD3368C61C522798 /* Debug */,
+				5D5939C258148CBADD4A53D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF8E4D55C5AC54B917032C75 /* Build configuration list for PBXNativeTarget "SMBHistoryFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BBE0FDB764FC95A1F2D3DF4 /* Debug */,
+				2BFD79D4E01FD73322CE008F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F65973A0E5D305A6AA26F4E9 /* Build configuration list for PBXNativeTarget "SMBHistory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63E445FBE09FE31756BCC1A0 /* Debug */,
+				4FA7182673916C70522B60CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		66B553DB7289F6E6B195D548 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		395A068876D40A265B791550 /* LetsMove */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LetsMove;
+		};
+		54B2E3A40E70B4EDD5F4A1C1 /* SMBHistoryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SMBHistoryCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 151A60462E8588FD341B508A /* Project object */;
+}

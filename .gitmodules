@@ -1,0 +1,3 @@
+[submodule "Sources/CSMB2/libsmb2"]
+	path = Sources/CSMB2/libsmb2
+	url = https://github.com/sahlberg/libsmb2.git

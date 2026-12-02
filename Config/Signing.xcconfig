@@ -1,0 +1,9 @@
+// Signed to run on this Mac only, with no Apple account, so a clone builds as it is.
+// To sign with your team (a free Personal Team will do), create Config/Local.xcconfig, which git ignores:
+//   DEVELOPMENT_TEAM = <team id>
+//   CODE_SIGN_IDENTITY = Apple Development
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
